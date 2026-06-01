@@ -1,0 +1,13 @@
+name: build-check
+
+on: [push, pull_request]
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Cai dat build tools
+        run: sudo apt-get update && sudo apt-get install -y build-essential
+      - name: Build bai-01 chuong-01
+        run: make BAI=chuong-01/bai-01

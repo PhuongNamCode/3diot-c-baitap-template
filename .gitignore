@@ -1,0 +1,13 @@
+# Build artifacts
+*.o
+*.elf
+*.bin
+build/
+program
+*.out
+a.out
+*.exe
+# Editor / OS
+.vscode/
+.DS_Store
+*.swp
